@@ -101,6 +101,11 @@
       "labels": ["local"],
       "keywords": ["benchmark", "evaluation", "harness", "ablation", "trace", "experiment"],
       "sortKeys": { "stars": { "githubStars": true } }
+    },
+    "dsh-chatgpt2api-imagegen": {
+      "category": "tools",
+      "labels": ["online", "byok"],
+      "sortKeys": { "stars": { "githubStars": true } }
     }
   }
 }
