@@ -20,10 +20,10 @@
     "verify:deployed": "node scripts/verify-deployed.mjs"
   },
   "dependencies": {
-    "@deepseek-ai/dsh-plugin-market-index": "^0.2.1-rc.5",
+    "@deepseek-ai/dsh-plugin-market-index": "^0.3.0-rc.4",
     "semver": "^7.8.6"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   }
 }
